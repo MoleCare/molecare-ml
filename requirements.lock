@@ -45,7 +45,7 @@ cwevals==0.0.1b1
     # via wandb
 distro==1.9.0
     # via cwevals
-filelock==4.2.9
+filelock==4.3.2
     # via
     #   -c constraints.txt
     #   huggingface-hub
@@ -130,7 +130,7 @@ markupsafe==3.0.4
     #   werkzeug
 mdurl==0.1.2
     # via markdown-it-py
-metaflow==2.19.39
+metaflow==2.19.41
     # via -r requirements.txt
 ml-dtypes==0.6.0
     # via
@@ -209,7 +209,7 @@ pygments==2.21.0
     # via
     #   pytest
     #   rich
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   -r requirements.txt
     #   pytest-cov
