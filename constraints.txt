@@ -9,7 +9,7 @@
 # Applied via: uv pip compile requirements.txt -c constraints.txt ...
 
 certifi>=2026.10.19
-cryptography>=50.0.2
+cryptography>=51.0.0
 filelock>=4.3.2
 fonttools>=4.69.1
 h11>=0.16.0
