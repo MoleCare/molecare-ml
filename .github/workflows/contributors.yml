@@ -35,7 +35,7 @@ permissions:
 
 jobs:
   wall:
-    uses: YauhenBichel/readme-contributors/.github/workflows/wall.yml@d73df761ba725943c859eb0ab264779b49f7877d # v1.9.3
+    uses: YauhenBichel/readme-contributors/.github/workflows/wall.yml@97c5b668c6ac77fbd95696b163438af8be42f7a9 # v1.10.0
     with:
       format: html
     secrets:
