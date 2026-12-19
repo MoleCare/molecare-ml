@@ -17,7 +17,7 @@ keras>=3.15.1
 tf-keras>=2.21.0
 numpy>=2.5.4
 scikit-learn>=1.9.1
-opencv-python-headless>=5.0.0.93,<6.0.0
+opencv-python-headless>=5.1.0.95,<6.0.0
 Pillow>=13.0.0
 
 # --- Derm Foundation (Google Health AI) -------------------------------------
